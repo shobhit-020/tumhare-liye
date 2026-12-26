@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tumhare liye</title>
+<meta name="claude:search" content="A romantic Hinglish love letter page. Open a sealed envelope, tap to reveal reasons you are loved, and read a few promises. Soft plum and rose design.">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbe9ee;--ink:#41203a;--paper:#fffafb;--rose:#b92f61;--on:#fff;--gold:#e9a23b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#26101f;--ink:#fbe4ec;--paper:#3a1a30;--rose:#ff8fb1;--on:#2a0d1d}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#26101f;--ink:#fbe4ec;--paper:#3a1a30;--rose:#ff8fb1;--on:#2a0d1d}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Nunito,system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:3rem 1.25rem;text-align:center}
+h1,h2,.hand{font-family:Kalam,cursive;line-height:1.3}
+h1{font-size:2.6rem;margin:0 0 1rem}
+h2{color:var(--rose);margin:4rem 0 1rem}
+button{font:700 1rem Nunito,sans-serif;background:var(--rose);color:var(--on);border:0;border-radius:2rem;padding:.8rem 1.6rem;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.paper{background:var(--paper);border:2px dashed var(--rose);border-radius:6px;padding:1.5rem;text-align:left;margin-top:1.5rem}
+#reason{font-size:1.5rem;min-height:5rem;display:grid;place-items:center}
+ul{list-style:"♥  ";text-align:left;padding-left:1.4rem}
+li::marker{color:var(--rose)}
+li{margin-bottom:.8rem}
+[hidden]{display:none}
+#sky{position:relative;aspect-ratio:1;background:#26103a;border-radius:1rem}
+#sky svg{position:absolute;inset:0;width:100%;height:100%}
+#line{fill:none;stroke:#ff8fb1;stroke-width:.6;opacity:0;transition:opacity 1.5s}
+#sky.done #line{opacity:1;fill:#ff8fb133}
+#sky button{position:absolute;transform:translate(-50%,-50%);background:none;color:#8d76a8;font-size:1.8rem;padding:.3rem}
+#sky button.lit{color:#ffd66b;text-shadow:0 0 12px #ffd66b}
+details{background:var(--paper);border-radius:.6rem;padding:.9rem 1rem;margin:.6rem 0;text-align:left}
+summary{cursor:pointer;font-weight:700}
+.h{position:fixed;bottom:-2rem;color:var(--rose);animation:up 4s ease-in forwards;pointer-events:none}
+@keyframes up{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.h{display:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Suno, Samira</h1>
+<p>Ye chhoti si jagah sirf tumhare liye banayi hai.</p>
+<button id="open">💌 Chitthi kholo</button>
+<div id="rest" hidden>
+<div class="paper hand">
+<p>Tum meri zindagi ka woh hissa ho jahan aake sab halka lagta hai. Tumhari hansi, tumhara gussa, tumhari chhoti chhoti baatein, mujhe sab apna lagta hai.</p>
+<p>Main perfect nahi hoon, par tumhare saath sachcha rehna chahta hoon.</p>
+</div>
+<h2>Samira, ye taare chhuo</h2>
+<p>Har taare mein ek baat chhupi hai. Aathon jalao.</p>
+<div id="sky"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon id="line" points="50,28 70,10 90,32 72,62 50,88 28,62 10,32 30,10"/></svg></div>
+<p id="reason" class="hand" aria-live="polite">Pehla taara chuno ✨</p>
+<h2>Jab mann ho, tab kholo</h2>
+<details><summary>Jab tum udaas ho</summary>Samira, sab theek dikhane ki zaroorat nahi. Mujhe bata dena, main bas sununga.</details>
+<details><summary>Jab tum mujhse naraz ho</summary>Naraz hona tumhara haq hai. Jab mann ho batana, main bina behas ke samajhne ki koshish karunga.</details>
+<details><summary>Jab khud par shak ho</summary>Ek din mein sab sahi karna zaroori nahi. Tum jaisi ho, kaafi ho.</details>
+<h2>Mere vaade</h2>
+<ul>
+<li>Sach bolunga, tab bhi jab bolna mushkil ho.</li>
+<li>Tumhari baat poori sununga, beech mein nahi kaatunga.</li>
+<li>Galti hui to maanunga aur sudharne ki koshish karunga.</li>
+<li>Tumhari marzi, tumhare sapne aur tumhari space ki izzat karunga.</li>
+<li>Bharosa sirf maangunga nahi, apne kaamon se kamaunga.</li>
+</ul>
+<h2>Aur aakhri baat</h2>
+<p>Jitna waqt chahiye, lo. Main yahin hoon.</p>
+<button id="love">Dil bhejo ♥</button>
+</div>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+const reasons=["Tumhari muskaan se mera bura din bhi theek ho jata hai.","Tum dil se sabka khayal rakhti ho.","Tumse baat karke sukoon milta hai.","Tum mujhe behtar insaan banne ka mann karati ho.","Tum jaisi ho, waisi hi pyari ho.","Tumhare saath khamoshi bhi achhi lagti hai.","Samira, ye naam sunte hi chehre pe muskaan aa jati hai.","Tumhare saath aane wala kal aur bhi achha lagta hai."];
+let n=0;
+function hearts(){for(let i=0;i<18;i++){const s=document.createElement("span");s.className="h";s.textContent="♥";s.style.left=Math.random()*95+"%";s.style.fontSize=1+Math.random()*2+"rem";s.style.animationDelay=Math.random()+"s";document.body.append(s);setTimeout(()=>s.remove(),5500)}}
+$("open").onclick=e=>{$("rest").hidden=false;e.target.hidden=true;hearts()};
+[[50,28],[70,10],[90,32],[72,62],[50,88],[28,62],[10,32],[30,10]].forEach(([x,y],i)=>{const b=document.createElement("button");b.textContent="★";b.setAttribute("aria-label","Taara "+(i+1));b.style.left=x+"%";b.style.top=y+"%";b.onclick=()=>{$("reason").textContent=reasons[i];if(!b.classList.contains("lit")){b.classList.add("lit");if(++n===8){$("sky").classList.add("done");$("reason").textContent+=" Aur dekho, saare taare tumhare liye dil ban gaye ❤️";hearts()}}};$("sky").append(b)});
+$("love").onclick=hearts;
+</script>
+</body>
+</html>
